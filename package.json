@@ -1,0 +1,19 @@
+{
+  "name": "playwright-e2e-framework",
+  "version": "1.0.0",
+  "description": "E2E test automation framework built with Playwright + TypeScript using Page Object Model pattern",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:login": "npx playwright test tests/login/",
+    "test:inventory": "npx playwright test tests/inventory/",
+    "test:cart": "npx playwright test tests/cart/",
+    "test:checkout": "npx playwright test tests/checkout/",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.0.0"
+  }
+}
